@@ -1,0 +1,62 @@
+{
+ "tag": "smoke10",
+ "mode": "agent",
+ "requests": 10,
+ "workers": 4,
+ "batch_size": 4,
+ "elapsed_s_this_invocation": 144.0,
+ "avg_s_per_case_this_invocation": 14.4,
+ "modes": {
+  "model": 10
+ },
+ "counters": {
+  "batches": 10,
+  "batch_sizes": {
+   "1": 10
+  },
+  "batch_parse_failures": 0,
+  "solo_retries": 0,
+  "case_cache_hits": 0,
+  "case_cache_misses": 10,
+  "inv_cache_hits": 0
+ },
+ "cache": {
+  "ad_limit": {
+   "hits": 20,
+   "misses": 29,
+   "hit_rate": 0.4082
+  },
+  "brief": {
+   "hits": 9,
+   "misses": 9,
+   "hit_rate": 0.5
+  },
+  "creative_analysis": {
+   "hits": 0,
+   "misses": 2,
+   "hit_rate": 0.0
+  },
+  "evidence": {
+   "hits": 10,
+   "misses": 10,
+   "hit_rate": 0.5
+  },
+  "outcome": {
+   "hits": 0,
+   "misses": 29,
+   "hit_rate": 0.0
+  },
+  "secondary": {
+   "hits": 0,
+   "misses": 29,
+   "hit_rate": 0.0
+  }
+ },
+ "case_cache_hit_rate": 0.0,
+ "failed_attempts": 13,
+ "model_latency_s": {
+  "sum": 432.8,
+  "mean": 9.02
+ },
+ "wall_s_recorded_per_case_sum": 902.6
+}

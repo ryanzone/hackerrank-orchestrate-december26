@@ -1,0 +1,64 @@
+{
+ "tag": "func30",
+ "mode": "agent",
+ "requests": 28,
+ "workers": 4,
+ "batch_size": 4,
+ "elapsed_s_this_invocation": 696.1,
+ "avg_s_per_case_this_invocation": 24.86,
+ "modes": {
+  "deterministic_fallback": 2,
+  "model": 26
+ },
+ "counters": {
+  "batches": 8,
+  "batch_sizes": {
+   "4": 4,
+   "3": 4
+  },
+  "batch_parse_failures": 3,
+  "solo_retries": 9,
+  "case_cache_hits": 0,
+  "case_cache_misses": 28,
+  "inv_cache_hits": 0
+ },
+ "cache": {
+  "ad_limit": {
+   "hits": 49,
+   "misses": 97,
+   "hit_rate": 0.3356
+  },
+  "brief": {
+   "hits": 38,
+   "misses": 6,
+   "hit_rate": 0.8636
+  },
+  "creative_analysis": {
+   "hits": 14,
+   "misses": 4,
+   "hit_rate": 0.7778
+  },
+  "evidence": {
+   "hits": 28,
+   "misses": 28,
+   "hit_rate": 0.5
+  },
+  "outcome": {
+   "hits": 0,
+   "misses": 100,
+   "hit_rate": 0.0
+  },
+  "secondary": {
+   "hits": 0,
+   "misses": 100,
+   "hit_rate": 0.0
+  }
+ },
+ "case_cache_hit_rate": 0.0,
+ "failed_attempts": 28,
+ "model_latency_s": {
+  "sum": 1885.6,
+  "mean": 11.86
+ },
+ "wall_s_recorded_per_case_sum": 2565.8
+}

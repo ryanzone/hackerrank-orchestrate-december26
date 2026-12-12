@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+code/.cache/
+code.zip
+submission-stage/
+log.txt

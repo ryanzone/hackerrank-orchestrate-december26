@@ -1,0 +1,6 @@
+# Core agent, planner, evaluator: Python 3.9+ standard library only (sqlite3, csv, json, urllib).
+# Optional extras (each degrades gracefully when absent):
+python-dotenv>=1.0          # loads OPENROUTER_API_KEY from a .env file
+opencv-python-headless>=4.8 # extracts still frames from ad videos for the vision model
+scipy>=1.11                 # only code/evaluation/moco_benchmark.py (exact MILP optimality check)
+numpy>=1.24                 # only code/evaluation/moco_benchmark.py
